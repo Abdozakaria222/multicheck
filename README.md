@@ -28,7 +28,15 @@ must supply the exact credentials for every account.
 - Automatically adds `http://` if you omit the scheme, de-duplicates input,
   and lets you stop a run at any time.
 
-## Installation
+## Download (Windows)
+
+A standalone `multicheck.exe` is built automatically by GitHub Actions.
+Grab it from the **[Actions](../../actions)** tab (latest run →
+`multicheck-windows` artifact), or from the
+**[Releases](../../releases)** page when a version tag is published.
+No Python installation needed to run the `.exe`.
+
+## Installation (from source)
 
 Requires Python 3.8+ (Tkinter ships with the standard CPython installer on
 Windows and macOS; on Linux install `python3-tk`).
